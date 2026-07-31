@@ -2,7 +2,7 @@
 
 &#x20; <a href="#">
 
-&#x20;   <img src="src/assets/image/logo.png" width="80" />
+&#x20;   <img src="web/src/assets/image/logo.png" width="80" />
 
 &#x20; </a>
 
@@ -59,17 +59,17 @@
 
 
 
-!\[Preview](Preview/1.jpg)
+!\[Preview](web/Preview/1.jpg)
 
-!\[Preview](Preview/1-2.jpg)
+!\[Preview](web/Preview/1-2.jpg)
 
-!\[Preview](Preview/1-3.jpg)
+!\[Preview](web/Preview/1-3.jpg)
 
-!\[Preview](Preview/2.jpg)
+!\[Preview](web/Preview/2.jpg)
 
-!\[Preview](Preview/1-1.jpg)
+!\[Preview](web/Preview/1-1.jpg)
 
-!\[Preview](Preview/2-1.jpg)
+!\[Preview](web/Preview/2-1.jpg)
 
 
 
