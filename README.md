@@ -1,11 +1,7 @@
 <p align="center">
 
-<a href="#">
-
-<img src="web/src/assets/image/logo.png" width="80" />
-
-</a>
-**耕云导航**
+<a href="#"><img src="web/src/assets/image/logo.png" width="80" /></a>
+ <p align="center">**耕云导航** </p>
 
 <p align="center">一款基于Vue3、Vite、Naive-UI和ThinkPHP6.0的前后台分离的简洁</p>
 
